@@ -1,0 +1,24 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Hermes private state and local runtime data
+.hermes/
+**/.hermes/
+config.yaml
+state.db
+*.sqlite
+*.sqlite3
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.DS_Store
